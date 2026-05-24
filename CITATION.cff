@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: "NKM/ABP proteome-mined cytotoxic peptide workflow"
+message: "If you use this code or data, cite the associated manuscript and the Naked Mole Rat Genome Resource where relevant."
+type: dataset
+authors:
+  - family-names: "Bolatchiev"
+    given-names: "Albert"
+    affiliation: "AlboGene LLC; Stavropol State Medical University"
+  - family-names: "Baturin"
+    given-names: "Vladimir"
+    affiliation: "Stavropol State Medical University"
+  - family-names: "Didenko"
+    given-names: "Nikolai"
+    affiliation: "Stavropol State Medical University"
+  - family-names: "Shchetinina"
+    given-names: "Elizaveta"
+    affiliation: "Stavropol State Medical University"
+  - family-names: "Shchetinin"
+    given-names: "Evgeny"
+    affiliation: "Stavropol Regional Clinical Oncology Dispensary"
+repository-code: "https://github.com/PeptiGen/naked_mole"
+date-released: "2026-05-22"
+references:
+  - type: article
+    title: "The Naked Mole Rat Genome Resource: facilitating analyses of cancer and longevity-related adaptations"
+    authors:
+      - family-names: "Keane"
+        given-names: "Michael"
+    journal: "Bioinformatics"
+    year: 2014
+    volume: 30
+    start: 3558
+    end: 3560
+    doi: "10.1093/bioinformatics/btu579"
