@@ -1,0 +1,2 @@
+role,organism,source_file,protein_count,note
+source proteome used for NKM mining,Heterocephalus glaber,raw_sources/nkm_pipeline/naked_mole_rat_local_proteome_21436.fasta,21436,"Local naked mole-rat proteome used in the documented peptide-mining workflow; source: Naked Mole Rat Genome Resource downloads (http://www.naked-mole-rat.org/downloads/); cite Keane et al., Bioinformatics 2014."

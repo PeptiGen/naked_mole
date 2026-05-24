@@ -1,0 +1,4 @@
+source,peptide,sequence,match_status,matched_protein_header
+local_naked_mole_rat_proteome,NKM9,FIKLLLKRK,found,tr|G5BR59|G5BR59_HETGA Lupus brain antigen 1-like protein OS=Heterocephalus glaber OX=10181 GN=GW7_11121 PE=4 SV=1
+local_naked_mole_rat_proteome,NKM14,KLRLKLLKKLK,found,tr|G5B267|G5B267_HETGA Ubiquitin-specific peptidase-like protein 1 OS=Heterocephalus glaber OX=10181 GN=GW7_05649 PE=4 SV=1
+local_naked_mole_rat_proteome,NKM17,LLLKFKKW,found,tr|G5BUB1|G5BUB1_HETGA Short transient receptor potential channel 6 OS=Heterocephalus glaber OX=10181 GN=GW7_15543 PE=4 SV=1

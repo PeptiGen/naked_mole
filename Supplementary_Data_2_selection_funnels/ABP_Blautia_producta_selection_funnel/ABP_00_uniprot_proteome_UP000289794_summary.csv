@@ -1,0 +1,2 @@
+role,organism,uniprot_proteome_id,source_file,protein_count
+source proteome used for ABP mining,Blautia producta,UP000289794,raw_sources/abp_pipeline/blautia_uniprot_UP000289794.fasta,5475

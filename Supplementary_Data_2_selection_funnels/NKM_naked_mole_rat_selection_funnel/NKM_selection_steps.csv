@@ -1,0 +1,7 @@
+family,step,operation,input_n,output_n,evidence
+NKM,1,"Cytotoxic/anticancer-oriented encrypted-peptide mining of the local naked mole-rat proteome, 8-21 aa; 1000 candidates per length, merged top 1000 by relativeScore.",14000.0,1000,naked_mole_rat_top_1000_mined_peptides.csv; top_1000.csv
+NKM,2,iDACP cytotoxic/anticancer peptide classifier; retained positive predictions.,1000.0,310,idacp_results.csv; top_310.csv
+NKM,3,"ENNACT/Timmons, HARD setting; retained probability >=0.99.",310.0,176,process_description.docx; top_176.csv
+NKM,4,ACPred-BMF; retained sequences with prediction probability equal to 1.,176.0,45,process_description.docx; top_45.csv
+NKM,5,In silico hemolysis filters using Timmons and DBAASP; retained low predicted hemolysis.,45.0,24,hemolysis.xlsx; top_24.csv
+NKM,6,"Cell-penetration HIGH, General AMP, ProtParam stability, and patent sequence search; final non-identical sequences selected.",24.0,3,cell_penetration.csv; top_5.csv; top_3.csv

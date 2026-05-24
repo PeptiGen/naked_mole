@@ -1,0 +1,5 @@
+family,step,operation,input_n,output_n,evidence
+ABP,1,"Antimicrobial-peptide-oriented encrypted-peptide mining of the Blautia producta proteome, 8-15 aa; top 1000 by relativeScore.",5475.0,1000,blautia_uniprot_UP000289794.fasta; top_1000.csv
+ABP,2,Retained mined peptides with relativeScore >0.85.,1000.0,69,mining_description.docx; top_69.fasta
+ABP,3,"DBAASP linear AMP prediction, protocol 3 (2022).",69.0,44,step1.fasta
+ABP,4,DBAASP clusterization and feasibility filter; six AMP-mined peptides proceeded to synthesis before exploratory cancer-cell cytotoxicity testing of candidates with available assay records.,44.0,6,step2_final.fasta; COA PDFs
